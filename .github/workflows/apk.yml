@@ -1,4 +1,4 @@
-name: APK
+lname: APK
 on: [push, workflow_dispatch]
 jobs:
   build:
@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.7"
-      - run: unzip -o WSCAuto_v6.zip -d projeto
+      - run: unzip -o WSCAuto_v7.zip -d projeto
       - run: cd projeto && gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
